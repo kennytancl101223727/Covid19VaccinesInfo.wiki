@@ -1,6 +1,9 @@
 Date/Location: 25-03-2021, Microsoft Team
+
 Attendees: Adrian Sim, Kenny Tan, Felix Lai, Loh Ngik Tao
+
 Start Time: 02:12 PM
+
 End Time: [exact!]
 
 Decisions
