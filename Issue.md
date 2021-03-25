@@ -6,4 +6,4 @@ Welcome to the Covid19VaccinesInfo wiki!
 
 #### Missing parts
 * Missing pages 2,3,4
-* 
+* MIssing content
