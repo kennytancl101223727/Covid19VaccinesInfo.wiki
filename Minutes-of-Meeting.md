@@ -8,12 +8,14 @@ End Time: [exact!]
 
 Decisions
 =========
-* [List of decisions, such as what the team will do.]
-* [Ideally linked to a task or reference document]
-* [Decisions often require actions as well, i.e. update process document]
-* 
+* None (No decision-making required during the meeting of this week, only actions)
 
 Actions
 =======
 * [This is the main list that we need]
 * [Each action has Target Date, Personal(s), action inc outcome]
+* GitHub repo is created successfully on 25/3/2021 by Loh Ngik Tao.
+* Existing source codes are pushed together to the GitHub repo on 25/3/2021 by Loh Ngik Tao.
+* Each of us has cloned the repo to get copy and test the webpage successfully on 25/3/2021.
+* Kenny Tan has created a new Github Wiki page to provide introduction of the project on 25/3/2021.
+* A Toggl Team Project was created by Kenny Tan on 25/3/2021.
