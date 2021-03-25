@@ -12,8 +12,6 @@ Decisions
 
 Actions
 =======
-* [This is the main list that we need]
-* [Each action has Target Date, Personal(s), action inc outcome]
 * GitHub repo is created successfully on 25/3/2021 by Loh Ngik Tao.
 * Existing source codes are pushed together to the GitHub repo on 25/3/2021 by Loh Ngik Tao.
 * Each of us has cloned the repo to get copy and test the webpage successfully on 25/3/2021.
