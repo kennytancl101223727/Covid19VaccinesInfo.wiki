@@ -9,3 +9,4 @@ Welcome to the Covid19VaccinesInfo wiki!
 * Missing website title
 * No footer
 * No website logo
+* Missing shortcut icon
