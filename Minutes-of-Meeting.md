@@ -19,3 +19,6 @@ Actions
 * Each of us has cloned the repo to get copy and test the webpage successfully on 25/3/2021.
 * Kenny Tan has created a new Github Wiki page to provide introduction of the project on 25/3/2021.
 * A Toggl Team Project was created by Kenny Tan on 25/3/2021.
+* Missing parts of the web page were located by Loh Ngik Tao on 25/3/2021.
+* Adrian Sim successfully identified the bugs contained in the web page on 25/3/2021.
+* Each of the meeting attendees discussed about the code template discussion via Slack on 25/3/2021.
