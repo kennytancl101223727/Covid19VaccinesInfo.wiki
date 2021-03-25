@@ -4,7 +4,7 @@ Attendees: Adrian Sim, Kenny Tan, Felix Lai, Loh Ngik Tao
 
 Start Time: 02:12 PM
 
-End Time: [exact!]
+End Time: 03:15 PM
 
 Decisions
 =========
