@@ -37,3 +37,4 @@ the project (like a homepage).
 complete the work. Someone needs to create and invite team members
 (using email addresses). We need to decide what activities to
 track.
+* Add screenshots of the meeting for week 4
