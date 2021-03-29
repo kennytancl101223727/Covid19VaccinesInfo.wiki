@@ -1,5 +1,7 @@
 <details>
-  <summary>Show Meeting Agenda for [Week 4 Project]</summary>
+  <summary>Show [Week 4 Project]</summary>
+Meeting Agenda for [Week 4 Project]
+
 Date/Location: Online
 
 Information Updates/Reminders
