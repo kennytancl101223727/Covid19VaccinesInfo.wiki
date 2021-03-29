@@ -1,5 +1,5 @@
-Meeting Agenda for [Week 4 Project]
-
+<details>
+  <summary>Show Meeting Agenda for [Week 4 Project]</summary>
 Date/Location: Online
 
 Information Updates/Reminders
@@ -39,3 +39,5 @@ complete the work. Someone needs to create and invite team members
 (using email addresses). We need to decide what activities to
 track.
 * Add screenshots of the meeting for week 4 via One Drive
+
+</details>
