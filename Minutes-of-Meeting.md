@@ -1,3 +1,8 @@
+<details>
+  <summary>Show [Week 4 Project]</summary>
+
+Minutes of Meeting for [Week 4 Project]
+
 Date/Location: 25-03-2021, Microsoft Team
 
 Attendees: Adrian Sim, Kenny Tan, Felix Lai, Loh Ngik Tao
@@ -20,3 +25,4 @@ Actions
 * 25-Mac, Loh Ngik Tao, Missing parts of the web page were located.
 * 25-Mac, Adrian Sim, The bugs contained in the web page is successfully identified.
 * 25-Mac, **Everyone**, Each of the meeting attendees discussed about the code template discussion via Slack.
+</details>
