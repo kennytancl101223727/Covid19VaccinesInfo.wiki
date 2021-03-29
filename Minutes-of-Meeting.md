@@ -1,8 +1,5 @@
 <details>
-  <summary>Show [Week 4 Project]</summary>
-
-Minutes of Meeting for [Week 4 Project]
-
+  <summary>Show Minutes of Meeting for [Week 4 Project]</summary>
 Date/Location: 25-03-2021, Microsoft Team
 
 Attendees: Adrian Sim, Kenny Tan, Felix Lai, Loh Ngik Tao
