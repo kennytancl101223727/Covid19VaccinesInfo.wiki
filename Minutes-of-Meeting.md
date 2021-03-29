@@ -12,11 +12,11 @@ Decisions
 
 Actions
 =======
-* GitHub repo is created successfully on 25/3/2021 by Loh Ngik Tao.
-* Existing source codes are pushed together to the GitHub repo on 25/3/2021 by Loh Ngik Tao.
-* Each of us has cloned the repo to get copy and test the webpage successfully on 25/3/2021.
-* Kenny Tan has created a new Github Wiki page to provide introduction of the project on 25/3/2021.
-* A Toggl Team Project was created by Kenny Tan on 25/3/2021.
-* Missing parts of the web page were located by Loh Ngik Tao on 25/3/2021.
-* Adrian Sim successfully identified the bugs contained in the web page on 25/3/2021.
-* Each of the meeting attendees discussed about the code template discussion via Slack on 25/3/2021.
+* 25-Mac, Loh Ngik Tao, GitHub repo is created successfully.
+* 25-Mac, Loh Ngik Tao, Existing source codes are pushed together to the GitHub repo.
+* 25-Mac, **Everyone**, Each of us has cloned the repo to get copy and test the webpage successfully.
+* 25-Mac, Kenny Tan, A new Github Wiki page to provide introduction of the project has been created.
+* 25-Mac, Kenny Tan, A Toggl Team Project was created.
+* 25-Mac, Loh Ngik Tao, Missing parts of the web page were located.
+* 25-Mac, Adrian Sim, The bugs contained in the web page is successfully identified.
+* 25-Mac, **Everyone**, Each of the meeting attendees discussed about the code template discussion via Slack.
