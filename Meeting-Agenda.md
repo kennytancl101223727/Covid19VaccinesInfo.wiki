@@ -1,6 +1,7 @@
 <details>
   <summary>Show Meeting Agenda for [Week 4 Project]</summary>
-Date/Location: Online
+Date: 25 March 2021
+Location: Online
 
 Information Updates/Reminders
 =============================
