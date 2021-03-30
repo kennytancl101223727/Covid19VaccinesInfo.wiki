@@ -1,12 +1,14 @@
 <details>
   <summary>Show Minutes of Meeting for [Week 4 Project]</summary>
-Date/Location: 25-03-2021, Microsoft Team
+Date: 25 March 2021
+
+Location: Online
 
 Attendees: Adrian Sim, Kenny Tan, Felix Lai, Loh Ngik Tao
 
 Start Time: 02:12 PM
 
-End Time: 03:15 PM
+End Time: 03:45 PM
 
 Decisions
 =========
