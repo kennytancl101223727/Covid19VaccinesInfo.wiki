@@ -14,12 +14,12 @@ Decisions
 
 Actions
 =======
-* 25-Mac, Loh Ngik Tao, GitHub repo is created successfully.
-* 25-Mac, Loh Ngik Tao, Existing source codes are pushed together to the GitHub repo.
-* 25-Mac, **Everyone**, Each of us has cloned the repo to get copy and test the webpage successfully.
+* 25-Mac, Kenny Tan, GitHub repo and add existing source codes are pushed together to the GitHub repo.
+* 25-Mac, Adrian Sim & Loh Ngik Tao & Lai Yee Fung, Cloned the repo to get copy and test the webpage successfully.
 * 25-Mac, Kenny Tan, A new Github Wiki page to provide introduction of the project has been created.
 * 25-Mac, Kenny Tan, A Toggl Team Project was created.
+* 25-Mac, **Everyone**, Each of the meeting attendees discussed about the code template discussion via Microsoft Teams.
 * 25-Mac, Loh Ngik Tao & Lai Yee Fung, Missing parts of the web page were located.
 * 25-Mac, Adrian Sim & Lai Yee Fung, The bugs contained in the web page is successfully identified.
-* 25-Mac, **Everyone**, Each of the meeting attendees discussed about the code template discussion via Slack.
+* 25-Mac, Adrian Sim, Add meeting of agenda and minutes of meeting to GitHub wiki.
 </details>
