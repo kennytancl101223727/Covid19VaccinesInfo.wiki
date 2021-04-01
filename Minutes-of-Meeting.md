@@ -60,13 +60,18 @@ Decisions
 
 Actions
 =======
-* 25-Mac, Kenny Tan, GitHub repo and add existing source codes are pushed together to the GitHub repo.
-* 25-Mac, Adrian Sim & Loh Ngik Tao & Lai Yee Fung, Cloned the repo to get copy and test the webpage successfully.
-* 25-Mac, Kenny Tan, A new Github Wiki page to provide introduction of the project has been created.
-* 25-Mac, Kenny Tan, A Toggl Team Project was created.
-* 25-Mac, **Everyone**, Each of the meeting attendees discussed about the code template discussion via Microsoft Teams.
-* 25-Mac, Loh Ngik Tao & Lai Yee Fung, Missing parts of the web page were located.
-* 25-Mac, Adrian Sim & Lai Yee Fung, The bugs contained in the web page is successfully identified.
-* 25-Mac, Adrian Sim, Add meeting of agenda and minutes of meeting to GitHub wiki.
+* 1-April, **Everyone**, each tasks, features and requirements of the project are being listed down.
+* 1-April, **Everyone**, `Checklists` has been added to some of the cards to log specific tasks.
+* 1-April, Adrian Sim, agenda meeting and minutes of meeting are added to the GitHub for reference.
+* 1-April, **Everyone**, COVID-19 Home page requires general information and this task is assigned to each developers.
+* 1-April, Adrian Sim, Adrian Sim is assigned to create Pfizer Vaccine Page 1.
+* 1-April, Kenny Tan, Kenny Tan is assigned to create AstraZeneca Vaccine Page 2.
+* 1-April, Loh Ngik Tao, Loh Ngik Tao is assigned to create Sinovac Vaccine Page 3.
+* 1-April, Felix Lai Yee Fung, Felix Lai Yee Fung is assigned to create Sputnik Vaccine Page 4.
+* 1-April, Adrian Sim, The incorrect website title of the given source code has been corrected.
+* 1-April, Loh Ngik Tao, a website logo has been added to the website for better identification.
+* 1-April, Felix Lai Yee Fung, Felix Lai Yee Fung is assigned to add the footer to the website.
+* 1-April, Kenny Tan, Kenny Tan has changed the color of menu bar properly.
+* 1-April, Kenny Tan, Kenny Tan has created Page 2 to 4.
 
 </details>
