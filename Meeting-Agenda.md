@@ -58,7 +58,15 @@ Information Updates/Reminders
 
 Decisions Needed
 ================
-*  None (only general items requiring Actions this week
+*  What are the features or functions to be implemented by each
+member for the next 2-week sprint? Team leader to record this
+information in the Gantt chart.
+* What coding styles should each developer be following? E.g.,
+line indentation, naming styles, etc.
+* What is the time and venue for the "daily scrum meeting"?
+Note: Since this is for learning purposes, you don't actually
+have to do it daily. But at least arrange a follow-up team
+meeting before the next lab.
 
 General Items
 =============
