@@ -70,28 +70,18 @@ meeting before the next lab.
 
 General Items
 =============
-* Someone needs to create a Trello board with 3 columns (To-do,
-Doing, Completed) for this project and invite other team members.
-As your meeting progresses, add cards in the To-Do column to
-record the tasks assigned to different team members.
-* Need a new GitHub repo for this project where the existing source
-codes can be added.
-* Team members will need to clone the repo to get a copy of the code
-base into your localhost directory "C:\xampp\htdocs". Test the
-webpages on localhost.
-* Go through the given codes and discuss how it works (what each
-part of the codes does). If you don't understand some codes, it
-is best to ask during the meeting so that everyone can learn and
-discover together. Later on when doing your report, you need to
-add some explanation about the codes.
-* Also need to identify bugs and missing parts in the website. Use
-a GitHub wiki page to list these items.
-* Need another GitHub wiki page to provide a simple introduction of
-the project (like a homepage).
-* Need a Toggl team project to track the time the team uses to
-complete the work. Someone needs to create and invite team members
-(using email addresses). We need to decide what activities to
-track.
-* Add screenshots of the meeting for week 4 via One Drive
+* Prioritise the list of required features (e.g., what features
+to be completed first for the next 1 week). Make sure you
+spread the required features to be completed over a 2-week
+duration.
+* For each feature assigned to you, break it down into smaller
+tasks, and record it in Trello. In Trello, you can use the
+"Checklist" item in a card to log these specific tasks. This
+will help you become clearer on the specific tasks to be
+completed for a particular feature.
+* There may be missing features, bugs or extension ideas that have
+not been identified and documented in the last meeting. Thus,
+you should continue to monitor for potential bugs as you engage
+in development work.
 
 </details>
