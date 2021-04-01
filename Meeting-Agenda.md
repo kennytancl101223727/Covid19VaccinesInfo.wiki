@@ -52,11 +52,9 @@ Location: Online
 
 Information Updates/Reminders
 =============================
-* The next two weeks are going to be about planning, completing,
-fixing and improving the codes.
-* Everyone should be able to use Git, GitHub's wiki and Trello. Ask
-for help if that is a problem.
-* We will be using toggl.com to keep track of time.
+* This meeting is about planning and managing the implementation of the website's basic functionalities based on the project owner's requirements.
+* We will use a 2-week sprint process to complete, improve and extend the project.
+* Everyone should be able to use the team's GitHub repo, wiki pages, Trello, and Toggl.
 
 Decisions Needed
 ================
