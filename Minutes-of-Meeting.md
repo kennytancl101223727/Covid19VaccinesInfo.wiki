@@ -25,3 +25,8 @@ Actions
 * 25-Mac, Adrian Sim & Lai Yee Fung, The bugs contained in the web page is successfully identified.
 * 25-Mac, Adrian Sim, Add meeting of agenda and minutes of meeting to GitHub wiki.
 </details>
+
+<details>
+  <summary>Show Minutes of Meeting for [Week 5 Project]</summary>
+
+</details>
