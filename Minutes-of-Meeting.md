@@ -28,15 +28,15 @@ Actions
 
 <details>
   <summary>Show Minutes of Meeting for [Week 5 Project]</summary>
-Date: 25 March 2021
+Date: 1 April 2021
 
 Location: Online
 
 Attendees: Adrian Sim, Kenny Tan, Felix Lai, Loh Ngik Tao
 
-Start Time: 02:12 PM
+Start Time: 02:05 PM
 
-End Time: 03:45 PM
+End Time: 03:59 PM
 
 Decisions
 =========
