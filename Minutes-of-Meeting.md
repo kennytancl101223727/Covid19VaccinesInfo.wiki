@@ -4,7 +4,7 @@ Date: 25 March 2021
 
 Location: Online
 
-Attendees: Adrian Sim, Kenny Tan, Felix Lai, Loh Ngik Tao
+Attendees: Adrian Sim, Kenny Tan, Lai Yee Fung, Loh Ngik Tao
 
 Start Time: 02:12 PM
 
@@ -32,7 +32,7 @@ Date: 1 April 2021
 
 Location: Online
 
-Attendees: Adrian Sim, Kenny Tan, Felix Lai, Loh Ngik Tao
+Attendees: Adrian Sim, Kenny Tan, Lai Yee Fung, Loh Ngik Tao
 
 Start Time: 02:05 PM
 
