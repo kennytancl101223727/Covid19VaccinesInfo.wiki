@@ -56,7 +56,7 @@ Decisions
     - Add footer to the webpage.
     - Fix and change the menu bar color for each webpage.
 * Each developer should obey the good practice of coding style such as good convention name, and proper block indentation. The naming styles should follow coding naming convention like Camelcase naming, short, no special characters etc.
-* The next team up meeting will be held on next week Tuesday 6 April 2021 1:00PM.
+* The next team up meeting will be held on next week Tuesday 6 April 2021 3:00PM.
 
 Actions
 =======
