@@ -65,12 +65,12 @@ Actions
 * 1-April, Adrian Sim, agenda meeting and minutes of meeting are added to the GitHub for reference.
 * 1-April, Adrian Sim, the incorrect website title of the given source code has been corrected.
 * 1-April, Loh Ngik Tao, a website logo has been added to the website for better identification.
-* 1-April, Lai Yee Fung, is assigned to add the footer to the website.
+* 1-April, Lai Yee Fung, a footer for the website is being added for each web page.
 * 1-April, Kenny Tan, change the color of menu bar properly and has created Page 2 to 4.
-* 6-April, Adrian Sim, is assigned to create Pfizer Vaccine Page 1.
-* 6-April, Kenny Tan, is assigned to create AstraZeneca Vaccine Page 2.
-* 6-April, Loh Ngik Tao, is assigned to create Sinovac Vaccine Page 3.
-* 6-April, Lai Yee Fung, is assigned to create Sputnik Vaccine Page 4.
-* 6-April, **Everyone**, COVID-19 Home page requires general information and this task is assigned to each developers.
+* 6-April, Adrian Sim, Pfizer Vaccine Page 1 is created with general information and images for illustration.
+* 6-April, Kenny Tan, AstraZeneca Vaccine Page 2 is created with general information and images for illustration.
+* 6-April, Loh Ngik Tao, Sinovac Vaccine Page 3 is created with general information and images for illustration.
+* 6-April, Lai Yee Fung, Sputnik Vaccine Page 1 is created with general information and images for illustration.
+* 6-April, **Everyone**, COVID-19 Home page requires general information and this task is assigned to each developer.
 
 </details>
