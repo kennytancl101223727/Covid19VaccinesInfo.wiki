@@ -85,3 +85,42 @@ you should continue to monitor for potential bugs as you engage
 in development work.
 
 </details>
+
+<details>
+  <summary>Show Meeting Agenda for [Week 6 Project]</summary>
+Date: 8 April 2021
+
+Location: Online
+
+Information Updates/Reminders
+=============================
+* We have 1 more week remaining to produce the project deliverables
+for Sprint 1 (refer to Pass Task 5.1 on Features and Requirements
+of the Vaccine Website Project).
+
+Decisions Needed
+================
+* Based on the estimated remaining time that we have, do we need
+to defer any non-essential features to Sprint 2? Remember to take
+into consideration the time you needed to write your Pass Task
+report too.
+* Set a deadline to finalize the submission branch. Recommend to
+be at least 3 days before submission deadline.
+
+General Items
+=============
+* Each member to give brief update on his/her own progress on the
+tasks assigned, and to bring up any unresolved problems that they
+encountered during Sprint 1-1.
+* To discuss potential solutions or workarounds for the issues
+raised by each member. If necessary, update the Trello board
+based on the agreed solutions.
+* To update and prioritize the remaining tasks listed in Trello
+board.
+* Someone to create a new branch in the project repo named
+"sprint_1_submission". Another member will then checkout (not
+create) the submission branch, merge their own working branch to
+it, and push the submission branch back to server. Continue with
+the remaining members. Your tutor will access this submission
+branch when evaluating your team's website for Sprint 1.
+</details>
