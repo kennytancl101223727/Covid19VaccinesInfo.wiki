@@ -74,3 +74,38 @@ Actions
 * 6-April, **Everyone**, COVID-19 Home page requires general information and this task is assigned to each developer.
 
 </details>
+
+<details>
+  <summary>Show Minutes of Meeting for [Week 6 Project]</summary>
+Date: 8 April 2021
+
+Location: Online
+
+Attendees: Adrian Sim, Kenny Tan, Lai Yee Fung, Loh Ngik Tao
+
+Start Time: 02:05 PM
+
+End Time: 03:59 PM
+
+Decisions
+=========
+* A brief update on the progress of the project.
+* Features and Requirements of the were listed down below:
+  - Fine-tune the website
+  - Things to-do
+    - Add styling to the heading of each page
+    - Change website title's font family on each page
+    - Change style of disclaimer on each page
+    - Add styling and features on the footer of each page
+* Each developer should obey the good practice of coding style such as good convention name, and proper block indentation. The naming styles should follow coding naming convention like Camelcase naming, short, no special characters etc.
+
+Actions
+=======
+* 8-April, **Everyone**, each task, features and requirements of the project are being listed down.
+* 8-April, Lai Yee Fung, agenda meeting and minutes of meeting are added to the GitHub for reference.
+* 8-April, Kenny Tan, styling is added to the headings of each page.
+* 8-April, Loh Ngik Tao, the font and style of the website title is changed.
+* 8-April, Lai Yee Fung, the style and color of disclaimer is changed.
+* 8-April, Adrian Sim, styling and features are added to the footer.
+
+</details>
