@@ -97,7 +97,9 @@ Decisions
     - Change website title's font family on each page
     - Change style of disclaimer on each page
     - Add styling and features on the footer of each page
-* Each developer should obey the good practice of coding style such as good convention name, and proper block indentation. The naming styles should follow coding naming convention like Camelcase naming, short, no special characters etc.
+* Due to the reason that we have completed most of the basic functionalities of the project, it is not necessary to defer any non-essential features to Sprint 2. We target to complete the extended features during Sprint 1.
+* The deadline to finalize the submission branch is 13/4/2021.
+
 
 Actions
 =======
