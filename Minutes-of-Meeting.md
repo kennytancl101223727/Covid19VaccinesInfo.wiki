@@ -120,31 +120,28 @@ Location: Online
 
 Attendees: Adrian Sim, Kenny Tan, Lai Yee Fung, Loh Ngik Tao
 
-Start Time:  PM
+Start Time: 2:05 PM
 
-End Time:  PM
+End Time: 3:30 PM
 
 Decisions
 =========
 * A brief update on the progress of the project.
-* Features and Requirements of the were listed down below:
-  - Fine-tune the website
-  - Things to-do
-    - Add styling to the heading of each page
-    - Change website title's font family on each page
-    - Change style of disclaimer on each page
-    - Add styling and features on the footer of each page
-* Due to the reason that we have completed most of the basic functionalities of the project, it is not necessary to defer any non-essential features to Sprint 2. We target to complete the extended features during Sprint 1.
-* The deadline to finalize the submission branch is 13/4/2021.
+* Extended Features and Requirements were listed down below:
+  - **Feature 7a**: Add a dynamic chart that tracks Malaysia's COVID-19 vaccination progress
+  - **Feature 7b**: Allow users to submit personal information to register for vaccination
+  - **Feature 7c**: Allow users to check whether they have registered for vaccination (new feature)
+* Automated-validation tools need to be used for proper standard coding format.
 
 
 Actions
 =======
-* 8-April, **Everyone**, each task, features and requirements of the project are being listed down.
-* 8-April, Lai Yee Fung, agenda meeting and minutes of meeting are added to the GitHub for reference.
-* 8-April, Kenny Tan, styling is added to the headings of each page.
-* 8-April, Loh Ngik Tao, the font and style of the website title is changed.
-* 8-April, Lai Yee Fung, the style and color of disclaimer is changed.
-* 8-April, Adrian Sim, styling and features are added to the footer.
+* 29-April, **Everyone**, each task, features and requirements of the project are being listed down.
+* 29-April, Adrian Sim, minutes of meeting are noted down and added to the GitHub for reference.
+* 29-April, Kenny Tan, team number is included in the website for reference.
+* 29-April, Lai Yee Fung, Feature 7a is implemented by embedding the dynamic chart.
+* 29-April, Adrian Sim, Feature 7b is implemented by extending the vaccine registration feature and button styling.
+* , **Everyone**, each webpage is validated correctly using automated code validation tool in Github.
+* , Loh Ngik Tao, Feature 7c is added to the website which checks for vaccine registration.
 
 </details>
