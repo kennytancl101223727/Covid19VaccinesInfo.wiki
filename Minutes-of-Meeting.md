@@ -141,7 +141,8 @@ Actions
 * 29-April, Kenny Tan, team number is included in the website for reference.
 * 29-April, Lai Yee Fung, Feature 7a is implemented by embedding the dynamic chart.
 * 29-April, Adrian Sim, Feature 7b is implemented by extending the vaccine registration feature and button styling.
-* 5-May, **Everyone**, each webpage is validated correctly using automated code validation tool in Github.
 * 4-May, Loh Ngik Tao, Feature 7c is added to the website which checks for vaccine registration.
+* 5-May, Kenny Tan, add body style in register.html, check_registration.html, reg_check.php, reg_process.php to enhance feature 7b.
+* 7-May, **Everyone**, each webpage is validated correctly using automated code validation tool in Github.
 
 </details>
