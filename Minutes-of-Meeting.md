@@ -138,11 +138,12 @@ Actions
 =======
 * 29-April, **Everyone**, each task, features and requirements of the project are being listed down.
 * 29-April, Adrian Sim, minutes of meeting are noted down and added to the GitHub for reference.
-* 29-April, Kenny Tan, team number is included in the website for reference.
+* 29-April, Kenny Tan, added Super-Linter tool .yml file code as automated code validation tool to GitHub.
+* 29-April, Kenny Tan, team number and registration button is included in header of website.
 * 29-April, Lai Yee Fung, Feature 7a is implemented by embedding the dynamic chart.
 * 29-April, Adrian Sim, Feature 7b is implemented by extending the vaccine registration feature and button styling.
 * 4-May, Loh Ngik Tao, Feature 7c is added to the website which checks for vaccine registration.
-* 5-May, Kenny Tan, add body style in register.html, check_registration.html, reg_check.php, reg_process.php to enhance feature 7b.
+* 5-May, Kenny Tan, added body style in register.html, check_registration.html, reg_check.php, reg_process.php to enhance feature 7b.
 * 7-May, **Everyone**, each webpage is validated correctly using automated code validation tool in Github.
 
 </details>
